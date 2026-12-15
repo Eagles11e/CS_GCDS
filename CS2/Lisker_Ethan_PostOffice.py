@@ -4,14 +4,14 @@
 #                                                                                   #
 #    NAME: Ethan Lisker                                                             #
 #                                                                                   #
-#    DATE: 12/ /                                                                    #
+#    DATE: 12/17/2026                                                               #
 #                                                                                   #
 #    LOG: Version 1.0: 12/10/2026 - Finished main functions, input, and output      #
-#                                                                                   # 
+#                                                                                   #
 #    Bugs: None                                                                     #
 #                                                                                   #
 #    DESCRIPTION: Calculates postage cost for 5 pieces of mail based on their       #
-#                 dimensions and the number of postal zones traveled.               #                                      
+#                 dimensions and the number of postal zones traveled.               #
 #                                                                                   #
 #    CHALLENGES: Edgecases                                                          #
 #####################################################################################
