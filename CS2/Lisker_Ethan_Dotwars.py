@@ -15,6 +15,7 @@
 #         Version 1.23: 11/20/2026 - Fixed sound effects and created new ones       #
 #         Version 1.3:  12/1/2026  - Removed all global variables and removed       #
 #                                    winsound issues                                #
+#         Version 1.31  12/15/2026 - Fixed 5 lines of documentation's spacing by 4  #
 #                                                                                   # 
 #    Bugs: None                                                                     #
 #                                                                                   #
@@ -326,15 +327,15 @@ def play_sound(result):
     Parameters:  result (str) - result of the player's shot
     Returns:     nothing
     """
-    try:                                                                                                             # Attempts to load pygame for WAV sound effects
+    try:                                                                                                         # Attempts to load pygame for WAV sound effects
 
-        pygame.mixer.init()                                                                                          # Initializes the pygame audio mixer
-        missile_sound = pygame.mixer.Sound("missile.wav")                                                            # Loads the VLS booster missile sound
-        explosion_sound = pygame.mixer.Sound("explosion.wav")                                                        # Loads the hit explosion sound
-        splash_sound = pygame.mixer.Sound("splash.wav")                                                              # Loads the miss water splash sound
-        use_pygame = True                                                                                            # Marks custom WAV sounds as ready
-    except Exception:                                                                                                # Falls back if pygame or WAV files are missing
-        use_pygame = False                                                                                           # Disables pygame audio
+        pygame.mixer.init()                                                                                      # Initializes the pygame audio mixer
+        missile_sound = pygame.mixer.Sound("missile.wav")                                                        # Loads the VLS booster missile sound
+        explosion_sound = pygame.mixer.Sound("explosion.wav")                                                    # Loads the hit explosion sound
+        splash_sound = pygame.mixer.Sound("splash.wav")                                                          # Loads the miss water splash sound
+        use_pygame = True                                                                                        # Marks custom WAV sounds as ready
+    except Exception:                                                                                            # Falls back if pygame or WAV files are missing
+        use_pygame = False                                                                                       # Disables pygame audio
     if use_pygame:                                                                                               # Checks if pygame WAV sounds are loaded
         if result == "hit":                                                                                      # Plays an explosion for a hit
             explosion_sound.play()                                                                               # Hit explosion sound
@@ -363,15 +364,15 @@ def report_result(result):
     Parameters:  result (str) - result of the player's shot
     Returns:     nothing
     """
-    try:                                                                                                             # Attempts to load pygame for WAV sound effects
+    try:                                                                                                         # Attempts to load pygame for WAV sound effects
 
-        pygame.mixer.init()                                                                                          # Initializes the pygame audio mixer
-        missile_sound = pygame.mixer.Sound("missile.wav")                                                            # Loads the VLS booster missile sound
-        explosion_sound = pygame.mixer.Sound("explosion.wav")                                                        # Loads the hit explosion sound
-        splash_sound = pygame.mixer.Sound("splash.wav")                                                              # Loads the miss water splash sound
-        use_pygame = True                                                                                            # Marks custom WAV sounds as ready
-    except Exception:                                                                                                # Falls back if pygame or WAV files are missing
-        use_pygame = False                                                                                           # Disables pygame audio    
+        pygame.mixer.init()                                                                                      # Initializes the pygame audio mixer
+        missile_sound = pygame.mixer.Sound("missile.wav")                                                        # Loads the VLS booster missile sound
+        explosion_sound = pygame.mixer.Sound("explosion.wav")                                                    # Loads the hit explosion sound
+        splash_sound = pygame.mixer.Sound("splash.wav")                                                          # Loads the miss water splash sound
+        use_pygame = True                                                                                        # Marks custom WAV sounds as ready
+    except Exception:                                                                                            # Falls back if pygame or WAV files are missing
+        use_pygame = False                                                                                       # Disables pygame audio    
     if use_pygame:                                                                                               # Plays the missile launch before revealing result
         missile_sound.play()                                                                                     # Launches VLS booster missile sound
         time.sleep(0.95)                                                                                         # Waits for missile flight before impact
